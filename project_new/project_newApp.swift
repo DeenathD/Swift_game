@@ -11,7 +11,7 @@ import SwiftUI
 struct project_newApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LandingView()
         }
     }
 }
